@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — the bedtime puzzle that dims you to sleep</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0a0e24; height: 100%; }
+  body {
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #wrap { width: min(960px, 100vw); }
+  canvas {
+    display: block; width: 100%; height: auto;
+    touch-action: none; cursor: grab; border-radius: 6px;
+  }
+  canvas:active { cursor: grabbing; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="540" aria-label="Lullock: a slow rotating bedtime puzzle. Drag a ring to turn it until its gap meets the moonbeam."></canvas>
+  <p id="status" aria-live="polite"></p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
